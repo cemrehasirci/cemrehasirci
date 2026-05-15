@@ -15,7 +15,7 @@ Kubernetes • Docker • Linux • Python • TypeScript • JavaScript • Pro
 - Container Security
 - Platform Engineering
 
-# 📫 Contact
+# Contact
 
 - GitHub: https://github.com/cemrehasirci
 - LinkedIn: https://www.linkedin.com/in/cemrehasirci
