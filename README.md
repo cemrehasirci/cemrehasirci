@@ -1,51 +1,19 @@
 # Hi, I'm Cemre Hasırcı 👋
 
-Computer Engineering student focused on Kubernetes, Cloud Native technologies and infrastructure security.
+Computer Engineering student focused on:
+- Kubernetes
+- Cloud Native Technologies
+- Infrastructure Security
+- Observability & Monitoring
 
-I enjoy building real-world projects around:
+## Tech Stack
+Kubernetes • Docker • Linux • Python • TypeScript • JavaScript • Prometheus • Grafana
+
+## Current Interests
 - Kubernetes Security
 - Admission Controllers
-- Observability & Monitoring
-- Containerized Systems
-- Policy Enforcement
-- Linux Infrastructure
-
----
-
-# 🚀 Featured Projects
-
-## 🔐 Kubernetes Admission Webhook
-Security-focused admission webhook for Kubernetes environments.
-
-### Features
-- Privileged container detection
-- Root user restriction
-- Image tag validation
-- Namespace-based policy management
-- Prometheus metrics integration
-- Grafana dashboards
-- Structured audit logging
-
-### Technologies
-`Kubernetes` `Python` `FastAPI` `Docker` `Prometheus` `Grafana`
-
----
-
-## 📦 Deploy Track
-Deployment tracking and monitoring focused infrastructure project.
-
-### Features
-- Deployment visibility
-- Monitoring integrations
-- Kubernetes-oriented architecture
-- Metrics collection
-- Infrastructure observability
-
-### Technologies
-`Kubernetes` `Docker` `Python` `Monitoring`
-
----
-
+- Container Security
+- Platform Engineering
 # 🛠️ Tech Stack
 
 ## Infrastructure & Cloud
@@ -61,15 +29,6 @@ Deployment tracking and monitoring focused infrastructure project.
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
----
-
-# 📊 Current Focus
-- Kubernetes Security
-- Cloud Native Systems
-- Observability
-- Container Security
-- Platform Engineering
 
 ---
 
