@@ -1,13 +1,13 @@
 # Hi, I'm Cemre Hasırcı 👋
 
-Computer Engineering student focused on:
+Focused on:
 - Kubernetes
 - Cloud Native Technologies
 - Infrastructure Security
 - Observability & Monitoring
 
 ## Tech Stack
-Kubernetes • Docker • Linux • Python • TypeScript • JavaScript • Prometheus • Grafana
+Kubernetes • Docker • Linux • Python • TypeScript • JavaScript
 
 ## Current Interests
 - Kubernetes Security
